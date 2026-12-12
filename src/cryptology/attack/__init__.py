@@ -1,7 +1,13 @@
-from .hash_table import LookupTable, TableBuilder, make_password_reducer
+from .hash_table import (
+    SingleReducerTable,
+    TableBuilder,
+    make_single_reducer,
+    make_rainbow_reducer,
+)
 
 __all__ = [
-    "LookupTable",
+    "SingleReducerTable",
     "TableBuilder",
-    "make_password_reducer",
+    "make_single_reducer",
+    "make_rainbow_reducer",
 ]
